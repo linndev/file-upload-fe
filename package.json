@@ -1,0 +1,22 @@
+{
+  "name": "file-upload-frontend",
+  "version": "1.0.0",
+  "description": "File upload page with Nuxt 2.0 and Vuetify",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt",
+    "build": "nuxt build",
+    "start": "nuxt start",
+    "generate": "nuxt generate"
+  },
+  "dependencies": {
+    "nuxt": "^2.17.3",
+    "@nuxtjs/vuetify": "^1.12.3",
+    "core-js": "^3.25.3"
+  },
+  "devDependencies": {
+    "@nuxtjs/eslint-config": "^11.0.0",
+    "eslint": "^8.50.0"
+  }
+}
+
